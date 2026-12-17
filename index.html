@@ -3,300 +3,101 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Bimalka de Silva · Finance & Operations</title>
-  <meta name="description" content="Bimalka de Silva — Glasgow-based finance professional running multi-entity, cross-border finance for growing businesses across the UK and EU.">
-  <meta property="og:title" content="Bimalka de Silva · Finance & Operations">
-  <meta property="og:description" content="Multi-entity accounting, cross-border VAT and lean finance operations for growing businesses across the UK and EU.">
+  <title>Bimalka de Silva · Finance &amp; Operations</title>
+  <meta name="description" content="Bimalka de Silva, Group Finance &amp; Operations Manager based in Glasgow. Multi-entity accounting and cross-border VAT across the UK and EU.">
+  <meta property="og:title" content="Bimalka de Silva · Finance &amp; Operations">
+  <meta property="og:description" content="Multi-entity accounting and cross-border VAT across the UK and EU.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://bimalkadesilva.github.io/">
-  <meta property="og:image" content="https://bimalkadesilva.github.io/profile.jpg">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <style>
+    :root { --text: #1f2529; --muted: #5b666d; --line: #dfe4e7; --link: #14597a; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: #fff; color: var(--text);
+      font: 17px/1.6 "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+    }
+    .page { max-width: 700px; margin: 0 auto; padding: 64px 24px 48px; }
+    h1 { font-size: 34px; line-height: 1.2; margin: 0 0 4px; font-weight: 650; }
+    h2 { font-size: 21px; line-height: 1.3; margin: 0 0 14px; font-weight: 650; }
+    p { margin: 0 0 14px; }
+    a { color: var(--link); text-underline-offset: 3px; }
+    a:hover { text-decoration-thickness: 2px; }
+    a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+    .role { color: var(--muted); margin-bottom: 20px; }
+    .links a { display: inline-block; margin-right: 20px; }
+    section { border-top: 1px solid var(--line); margin-top: 36px; padding-top: 32px; }
+    ul { margin: 0; padding-left: 20px; }
+    li { margin-bottom: 10px; }
+    .jobs { list-style: none; padding: 0; }
+    .jobs li { display: grid; grid-template-columns: 80px 1fr; gap: 12px; }
+    .jobs .year, .jobs .what, .detail { color: var(--muted); }
+    .jobs .what, .detail { display: block; }
+    footer { color: var(--muted); font-size: 15px; margin-top: 48px; }
+    @media (max-width: 480px) {
+      .page { padding-top: 40px; }
+      h1 { font-size: 29px; }
+      .jobs li { grid-template-columns: 60px 1fr; }
+    }
+  </style>
 </head>
 <body>
+<div class="page">
 
-<header class="nav" id="top">
-  <a class="brand" href="#top" aria-label="Bimalka de Silva, home">
-    <span class="brand-mark">BdS</span>
-  </a>
-  <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
-    <span></span><span></span>
-  </button>
-  <nav id="nav-links" class="nav-links">
-    <a href="#about">About</a>
-    <a href="#expertise">Expertise</a>
-    <a href="#impact">Impact</a>
-    <a href="#work-with-me">Work with me</a>
-    <a href="#ideas">Ideas</a>
-    <a class="nav-cta" href="#contact">Let’s talk</a>
-  </nav>
-</header>
+  <header>
+    <h1>Bimalka de Silva</h1>
+    <p class="role">Group Finance &amp; Operations Manager, Glasgow</p>
+    <p>I look after finance for three companies across the UK and the Netherlands, working in pounds and euros and covering UK, Dutch and Polish VAT.</p>
+    <p class="links">
+      <a href="mailto:desilvabimalka@yahoo.com">desilvabimalka@yahoo.com</a>
+      <a href="https://www.linkedin.com/in/bimalkadesilva">LinkedIn</a>
+    </p>
+  </header>
 
-<main>
+  <main>
+    <section>
+      <h2>About</h2>
+      <p>I started my career in Colombo, valuing institutional funds for HSBC’s Edinburgh-based clients. I then worked in healthcare finance for US clients, where I was promoted twice in just over two years.</p>
+      <p>In 2022 I moved to Scotland for an MSc in Accounting &amp; Finance at the University of Dundee. Today I am the in-house finance function for an international chess-publishing group.</p>
+      <p>I am CIMA part-qualified, working towards CGMA, and a member of the GLG expert network.</p>
+    </section>
 
-  <!-- HERO -->
-  <section class="hero">
-    <div class="hero-grid" aria-hidden="true"></div>
-    <div class="wrap hero-inner">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="dot"></span>Finance &amp; Operations · Glasgow, UK</p>
-        <h1>
-          One finance mind.<br>
-          Three companies.<br>
-          <span class="hl">Two currencies.</span><br>
-          Zero gaps.
-        </h1>
-        <p class="lede">
-          I’m Bimalka de Silva. I build and run the finance engine behind growing,
-          cross-border businesses — keeping every entity, every currency and every
-          VAT return clean, on time and decision-ready.
-        </p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#contact">Work with me <span aria-hidden="true">→</span></a>
-          <a class="btn btn-ghost" href="https://www.linkedin.com/in/bimalkadesilva" target="_blank" rel="noopener">LinkedIn</a>
-        </div>
-      </div>
-
-      <figure class="hero-photo">
-        <div class="photo-frame">
-          <!-- Replace profile.jpg with your own photo any time (square works best). -->
-          <img src="profile.jpg" alt="Portrait of Bimalka de Silva"
-               onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
-          <div class="photo-fallback" aria-hidden="true">BdS</div>
-        </div>
-        <figcaption class="photo-tag">
-          <span class="mono">Now</span>
-          Group Finance &amp; Operations Manager
-        </figcaption>
-      </figure>
-    </div>
-
-    <div class="wrap">
-      <dl class="stats">
-        <div><dt>3</dt><dd>legal entities run end to end</dd></div>
-        <div><dt>3</dt><dd>VAT jurisdictions — UK, NL, PL</dd></div>
-        <div><dt>2</dt><dd>currencies, one clear picture</dd></div>
-        <div><dt>10<span>yrs</span></dt><dd>across banking, healthcare &amp; publishing finance</dd></div>
-      </dl>
-    </div>
-  </section>
-
-  <!-- ABOUT -->
-  <section class="section" id="about">
-    <div class="wrap split">
-      <div class="section-head">
-        <span class="num">01</span>
-        <h2>The story so far</h2>
-      </div>
-      <div class="prose">
-        <p class="big">
-          I like the moment a messy set of numbers turns into something a
-          director can act on.
-        </p>
-        <p>
-          My career started in Colombo, valuing institutional fund portfolios for
-          HSBC’s Edinburgh-based clients — daily Net Asset Values where every figure
-          had to be right before the cut-off. From there I moved into healthcare
-          revenue-cycle finance for US clients, where I was promoted twice in just
-          over two years and rebuilt how receivables were recorded.
-        </p>
-        <p>
-          In 2022 I moved to Scotland for an MSc in Accounting &amp; Finance at the
-          University of Dundee. Today I’m the entire in-house finance function for
-          an international chess-publishing group — three companies across the UK
-          and the Netherlands — and the only person who sees all of their numbers
-          at once.
-        </p>
-        <p>
-          I’m CIMA part-qualified and working towards CGMA, and I’m a member of the
-          GLG expert network, advising on finance and multi-entity accounting.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- EXPERTISE -->
-  <section class="section section-dark" id="expertise">
-    <div class="wrap">
-      <div class="section-head row">
-        <span class="num">02</span>
-        <h2>What I’m known for</h2>
-      </div>
-      <div class="cards">
-        <article class="card">
-          <span class="card-icon" aria-hidden="true">◧</span>
-          <h3>Multi-entity &amp; group finance</h3>
-          <p>Full accounting cycle across several legal entities — reconciliations, intercompany, month-end close and group reporting in GBP and EUR.</p>
-        </article>
-        <article class="card">
-          <span class="card-icon" aria-hidden="true">⇄</span>
-          <h3>Cross-border VAT &amp; compliance</h3>
-          <p>Keeping UK, Dutch and Polish VAT on track, and reviewing what external accountants prepare before anything is filed.</p>
-        </article>
-        <article class="card">
-          <span class="card-icon" aria-hidden="true">◎</span>
-          <h3>Lean finance operations</h3>
-          <p>Running finance as a team of one: payables, receivables, payroll, royalties and logistics, without dropping a deadline.</p>
-        </article>
-        <article class="card">
-          <span class="card-icon" aria-hidden="true">✦</span>
-          <h3>Systems that scale</h3>
-          <p>Advanced Xero administrator with SAP, Workday, Exact Online and QuickBooks experience — and an eye for where processes break.</p>
-        </article>
-      </div>
-
-      <ul class="tools" aria-label="Systems and tools">
-        <li>Xero</li><li>SAP</li><li>Workday</li><li>Exact Online</li><li>QuickBooks</li><li>Excel · Macros · Pivots</li>
+    <section>
+      <h2>What I do</h2>
+      <ul>
+        <li>Full accounting cycle for several companies, including month-end close, intercompany and group reporting</li>
+        <li>UK, Dutch and Polish VAT, and review of external accountants’ work before filing</li>
+        <li>Payables, receivables, payroll, royalties and logistics</li>
+        <li>Xero administration, with experience in SAP, Workday, Exact Online, QuickBooks and Excel</li>
       </ul>
-    </div>
-  </section>
+    </section>
 
-  <!-- IMPACT -->
-  <section class="section" id="impact">
-    <div class="wrap">
-      <div class="section-head row">
-        <span class="num">03</span>
-        <h2>Moments that define my work</h2>
-      </div>
+    <section>
+      <h2>Experience and education</h2>
+      <ul class="jobs">
+        <li><span class="year">Today</span><span>Quality Chess and New in Chess <span class="what">Group Finance &amp; Operations Manager</span></span></li>
+        <li><span class="year">2023</span><span>University of Dundee <span class="what">MSc Accounting &amp; Finance, Merit</span></span></li>
+        <li><span class="year">2020</span><span>HealthRecon Connect <span class="what">US healthcare finance</span></span></li>
+        <li><span class="year">2019</span><span>Acuity Stockbrokers <span class="what">Client accounting in investment trading</span></span></li>
+        <li><span class="year">2015</span><span>HSBC <span class="what">Daily net asset values for institutional funds</span></span></li>
+      </ul>
+    </section>
 
-      <div class="impact">
-        <article class="impact-item">
-          <p class="impact-kicker mono">No handover. No interruption.</p>
-          <h3>Took over a foreign ledger overnight</h3>
-          <p>When the Dutch company’s accountant resigned, I absorbed its entire accounting function with no handover period — and reporting, filing and supplier payments carried on without a missed beat.</p>
-        </article>
-        <article class="impact-item">
-          <p class="impact-kicker mono">1 company → 3 companies</p>
-          <h3>Grew the role as the group grew</h3>
-          <p>Started as bookkeeper for one company. As the group expanded through acquisition and incorporation, I took on finance and operations for all three — with no increase in finance headcount.</p>
-        </article>
-        <article class="impact-item">
-          <p class="impact-kicker mono">Trusted reviewer</p>
-          <h3>The last check before filing</h3>
-          <p>I review and challenge the VAT returns and annual accounts prepared by the group’s external firms, agreeing the figures before they go to the directors for sign-off.</p>
-        </article>
-        <article class="impact-item">
-          <p class="impact-kicker mono">Accuracy by design</p>
-          <h3>Rebuilt receivables for auditability</h3>
-          <p>At HealthRecon I introduced a double-entry system for accounts receivable, making the ledger more accurate and far easier to audit — and was twice named a company Value Champion.</p>
-        </article>
-      </div>
-    </div>
-  </section>
+    <section>
+      <h2>Research</h2>
+      <ul>
+        <li><a href="https://www.researchgate.net/search?q=Impact%20of%20Corporate%20Social%20Responsibility%20Financial%20Performance%20UK%20Listed%20Companies%20De%20Silva">The impact of corporate social responsibility on the financial performance of UK listed companies</a> <span class="detail">2023</span></li>
+        <li><a href="https://www.researchgate.net/search?q=Financial%20Behaviour%20of%20Millennials%20University%20Undergraduates%20Sri%20Lanka">Financial behaviour of millennials: a study on university undergraduates in Sri Lanka</a> <span class="detail">2020, with A. Adhikari</span></li>
+      </ul>
+    </section>
 
-  <!-- JOURNEY -->
-  <section class="section section-tint" id="journey">
-    <div class="wrap">
-      <div class="section-head row">
-        <span class="num">04</span>
-        <h2>The path</h2>
-      </div>
-      <ol class="journey">
-        <li><span class="yr mono">2015</span><strong>HSBC</strong><span>Daily NAV for institutional funds</span></li>
-        <li><span class="yr mono">2019</span><strong>Acuity Stockbrokers</strong><span>Client accounting in investment trading</span></li>
-        <li><span class="yr mono">2020</span><strong>HealthRecon Connect</strong><span>US healthcare finance · promoted twice</span></li>
-        <li><span class="yr mono">2023</span><strong>University of Dundee</strong><span>MSc Accounting &amp; Finance, Merit</span></li>
-        <li class="now"><span class="yr mono">Today</span><strong>Quality Chess · New in Chess</strong><span>Group Finance &amp; Operations Manager</span></li>
-      </ol>
-    </div>
-  </section>
+    <section>
+      <h2>Work with me</h2>
+      <p>I am open to conversations about finance and operations roles, finance support for small and growing businesses, and talks or research. <a href="mailto:desilvabimalka@yahoo.com">Send me an email</a>.</p>
+    </section>
+  </main>
 
-  <!-- WORK WITH ME -->
-  <section class="section section-dark" id="work-with-me">
-    <div class="wrap">
-      <div class="section-head row">
-        <span class="num">05</span>
-        <h2>Ways to work together</h2>
-      </div>
-      <div class="offers">
-        <article class="offer">
-          <h3>Hiring for finance?</h3>
-          <p>I’m open to conversations about finance and operations roles where multi-entity, international or high-ownership work matters.</p>
-          <a href="#contact">Start a conversation →</a>
-        </article>
-        <article class="offer">
-          <h3>Need finance support?</h3>
-          <p>Small and growing businesses: help with multi-entity set-up, Xero clean-ups, VAT across borders, or working with your external accountants.</p>
-          <a href="#contact">Tell me what you need →</a>
-        </article>
-        <article class="offer">
-          <h3>Speaking &amp; collaboration</h3>
-          <p>Talks, panels, research or writing on lean finance, cross-border SMEs, CSR and financial behaviour.</p>
-          <a href="#contact">Invite me →</a>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- IDEAS / RESEARCH / PROJECTS -->
-  <section class="section" id="ideas">
-    <div class="wrap">
-      <div class="section-head row">
-        <span class="num">06</span>
-        <h2>Ideas &amp; research</h2>
-      </div>
-
-      <div class="papers">
-        <a class="paper" href="https://www.researchgate.net/search?q=Impact%20of%20Corporate%20Social%20Responsibility%20Financial%20Performance%20UK%20Listed%20Companies%20De%20Silva" target="_blank" rel="noopener">
-          <span class="mono">2023 · ResearchGate</span>
-          <h3>The impact of corporate social responsibility on the financial performance of UK listed companies</h3>
-          <span class="arrow" aria-hidden="true">↗</span>
-        </a>
-        <a class="paper" href="https://www.researchgate.net/search?q=Financial%20Behaviour%20of%20Millennials%20University%20Undergraduates%20Sri%20Lanka" target="_blank" rel="noopener">
-          <span class="mono">2020 · ResearchGate · with A. Adhikari</span>
-          <h3>Financial behaviour of millennials: a study on university undergraduates in Sri Lanka</h3>
-          <span class="arrow" aria-hidden="true">↗</span>
-        </a>
-      </div>
-
-      <!--
-        PROJECTS & PORTFOLIO
-        When you have projects to show, copy one <article class="project"> block per project
-        and delete the "coming soon" placeholder.
-
-        <article class="project">
-          <span class="mono">2026 · Case study</span>
-          <h3>Project title</h3>
-          <p>One or two sentences on the problem, what you did and the result.</p>
-          <a href="https://..." target="_blank" rel="noopener">Read more ↗</a>
-        </article>
-      -->
-      <div class="projects">
-        <div class="project project-soon">
-          <span class="mono">Coming soon</span>
-          <h3>Projects &amp; portfolio</h3>
-          <p>Case studies and finance projects will live here.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section class="contact" id="contact">
-    <div class="hero-grid" aria-hidden="true"></div>
-    <div class="wrap contact-inner">
-      <p class="eyebrow"><span class="dot"></span>Open to new conversations</p>
-      <h2>Let’s make the numbers<br><span class="hl">work for you.</span></h2>
-      <div class="contact-links">
-        <a class="btn btn-primary btn-lg" href="mailto:desilvabimalka@yahoo.com">desilvabimalka@yahoo.com</a>
-        <a class="btn btn-ghost btn-lg" href="https://www.linkedin.com/in/bimalkadesilva" target="_blank" rel="noopener">Connect on LinkedIn ↗</a>
-      </div>
-    </div>
-  </section>
-
-</main>
-
-<footer class="footer">
-  <div class="wrap footer-inner">
-    <span>© <span id="year">2026</span> Bimalka de Silva</span>
-    <span>Glasgow, Scotland</span>
-    <a href="#top">Back to top ↑</a>
-  </div>
-</footer>
-
-<script src="main.js"></script>
+  <footer>© 2026 Bimalka de Silva</footer>
+</div>
 </body>
 </html>
