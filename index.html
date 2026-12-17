@@ -9,95 +9,220 @@
   <meta property="og:description" content="Multi-entity accounting and cross-border VAT across the UK and EU.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://bimalkadesilva.github.io/">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231a73e8'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='17' fill='white' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap" rel="stylesheet">
   <style>
-    :root { --text: #1f2529; --muted: #5b666d; --line: #dfe4e7; --link: #14597a; }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0; background: #fff; color: var(--text);
-      font: 17px/1.6 "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+    :root {
+      --bg: #fff; --light: #f8f9fa; --text: #202124; --soft: #5f6368;
+      --line: #dadce0; --blue: #1a73e8; --blue-dark: #185abc; --pale: #e8f0fe;
+      --font: Roboto, "Segoe UI", Arial, sans-serif;
     }
-    .page { max-width: 700px; margin: 0 auto; padding: 64px 24px 48px; }
-    h1 { font-size: 34px; line-height: 1.2; margin: 0 0 4px; font-weight: 650; }
-    h2 { font-size: 21px; line-height: 1.3; margin: 0 0 14px; font-weight: 650; }
-    p { margin: 0 0 14px; }
-    a { color: var(--link); text-underline-offset: 3px; }
-    a:hover { text-decoration-thickness: 2px; }
-    a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
-    .role { color: var(--muted); margin-bottom: 20px; }
-    .links a { display: inline-block; margin-right: 20px; }
-    section { border-top: 1px solid var(--line); margin-top: 36px; padding-top: 32px; }
-    ul { margin: 0; padding-left: 20px; }
-    li { margin-bottom: 10px; }
-    .jobs { list-style: none; padding: 0; }
-    .jobs li { display: grid; grid-template-columns: 80px 1fr; gap: 12px; }
-    .jobs .year, .jobs .what, .detail { color: var(--muted); }
-    .jobs .what, .detail { display: block; }
-    footer { color: var(--muted); font-size: 15px; margin-top: 48px; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 var(--font); }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 28px; }
+    a { color: inherit; }
+    a:focus-visible { outline: 2px solid var(--blue); outline-offset: 4px; }
+    h1, h2 { font-weight: 400; margin: 0; }
+    h1 { font-size: clamp(34px, 5vw, 52px); line-height: 1.2; }
+    h2 { font-size: clamp(26px, 3vw, 32px); line-height: 1.25; }
+    p { margin: 0 0 16px; }
+
+    nav { display: flex; align-items: center; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; padding: 20px 0; }
+    .brand { color: var(--text); font-size: 20px; text-decoration: none; }
+    .menu { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 26px; font-size: 15px; color: var(--soft); }
+    .menu a { text-decoration: none; padding: 6px 0; }
+    .menu a:hover { color: var(--blue); }
+
+    .hero { display: grid; grid-template-columns: 1fr 230px; gap: 56px; align-items: center; padding: 64px 0 72px; }
+    .place { color: var(--soft); margin-bottom: 18px; }
+    .lede { color: var(--soft); max-width: 560px; margin: 26px 0 30px; }
+    .buttons { display: flex; flex-wrap: wrap; gap: 14px; }
+    .btn { border: 1px solid var(--line); border-radius: 99px; padding: 11px 24px; color: var(--blue); background: var(--bg); font-weight: 500; text-decoration: none; }
+    .btn:hover { background: var(--pale); }
+    .btn.main { background: var(--blue); border-color: var(--blue); color: #fff; }
+    .btn.main:hover { background: var(--blue-dark); }
+    .photo { margin: 0; }
+    .frame { position: relative; width: 218px; height: 250px; border-radius: 20px; background: var(--pale); display: grid; place-items: center; overflow: hidden; font: 400 48px/1 var(--font); color: var(--blue); }
+    .frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .photo figcaption { margin-top: 14px; font-size: 15px; line-height: 1.4; color: var(--soft); }
+
+    .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; border-top: 1px solid var(--line); margin: 0; padding: 30px 0 60px; }
+    .stats div { display: flex; flex-direction: column; }
+    .stats dt { order: 2; color: var(--soft); font-size: 16px; line-height: 1.5; }
+    .stats dd { margin: 0 0 6px; color: var(--blue); font: 400 38px/1.2 var(--font); }
+
+    section { padding: 76px 0; }
+    .warm { background: var(--light); }
+    .split { display: grid; grid-template-columns: 1fr 1.5fr; gap: 28px 56px; }
+    .text { color: #3c4043; }
+    .text > :last-child { margin-bottom: 0; }
+    ul { list-style: none; margin: 0; padding: 0; }
+    .skills { display: flex; flex-wrap: wrap; gap: 12px; }
+    .skills li { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 9px 16px; }
+    .work { list-style: disc; padding-left: 20px; }
+    .work li { margin-bottom: 10px; }
+    .jobs li { display: grid; grid-template-columns: 80px 1fr; gap: 12px; padding: 14px 0; border-top: 1px solid var(--line); }
+    .jobs li:first-child { border-top: 0; padding-top: 0; }
+    .jobs strong { display: block; color: var(--text); font-weight: 500; }
+    .year { color: var(--soft); }
+
+    .tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 20px; margin-top: 32px; }
+    .tile { display: block; background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 24px; text-decoration: none; }
+    a.tile:hover { border-color: var(--blue); }
+    a.tile:hover h3 { color: var(--blue); }
+    .tile h3 { font: 500 18px/1.45 var(--font); margin: 8px 0 0; }
+    .tile p { margin: 10px 0 0; color: var(--soft); font-size: 16px; }
+    .tile .type { color: var(--soft); font-size: 15px; }
+
+    footer { border-top: 1px solid var(--line); color: var(--soft); font-size: 15px; padding: 26px 0; }
+
+    @media (max-width: 800px) {
+      .hero { grid-template-columns: 1fr; gap: 44px; padding: 36px 0 52px; }
+      .stats { grid-template-columns: 1fr 1fr; }
+      .split { grid-template-columns: 1fr; }
+      section { padding: 56px 0; }
+      .frame { width: 160px; height: 184px; font-size: 42px; }
+    }
     @media (max-width: 480px) {
-      .page { padding-top: 40px; }
-      h1 { font-size: 29px; }
-      .jobs li { grid-template-columns: 60px 1fr; }
+      .wrap { padding: 0 20px; }
+      .menu { gap: 4px 18px; }
+      .jobs li { grid-template-columns: 58px 1fr; }
     }
   </style>
 </head>
 <body>
-<div class="page">
 
-  <header>
-    <h1>Bimalka de Silva</h1>
-    <p class="role">Group Finance &amp; Operations Manager, Glasgow</p>
-    <p>I look after finance for three companies across the UK and the Netherlands, working in pounds and euros and covering UK, Dutch and Polish VAT.</p>
-    <p class="links">
-      <a href="mailto:desilvabimalka@yahoo.com">desilvabimalka@yahoo.com</a>
-      <a href="https://www.linkedin.com/in/bimalkadesilva">LinkedIn</a>
-    </p>
-  </header>
+<header class="wrap">
+  <nav aria-label="Main">
+    <a class="brand" href="#">Bimalka de Silva</a>
+    <div class="menu">
+      <a href="#about">About</a>
+      <a href="#what-i-do">What I do</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#ideas">Ideas</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
 
-  <main>
-    <section>
-      <h2>About</h2>
-      <p>I started my career in Colombo, valuing institutional funds for HSBC’s Edinburgh-based clients. I then worked in healthcare finance for US clients, where I was promoted twice in just over two years.</p>
-      <p>In 2022 I moved to Scotland for an MSc in Accounting &amp; Finance at the University of Dundee. Today I am the in-house finance function for an international chess-publishing group.</p>
-      <p>I am CIMA part-qualified, working towards CGMA, and a member of the GLG expert network.</p>
-    </section>
+  <div class="hero">
+    <div>
+      <p class="place">Finance &amp; Operations, Glasgow, UK</p>
+      <h1>One finance mind.<br>Three companies.<br>Two currencies.<br>Zero gaps.</h1>
+      <p class="lede">I’m Bimalka de Silva. I look after finance for three companies across the UK and the Netherlands.</p>
+      <div class="buttons">
+        <a class="btn main" href="#contact">Contact me</a>
+        <a class="btn" href="https://www.linkedin.com/in/bimalkadesilva">LinkedIn</a>
+      </div>
+    </div>
+    <figure class="photo">
+      <!-- To show your photo, upload it to this folder as profile.jpg -->
+      <div class="frame"><span aria-hidden="true">BdS</span><img src="profile.jpg" alt="Bimalka de Silva" onerror="this.remove()"></div>
+      <figcaption>Group Finance &amp; Operations Manager</figcaption>
+    </figure>
+  </div>
 
-    <section>
+  <dl class="stats">
+    <div><dt>legal entities run end to end</dt><dd>3</dd></div>
+    <div><dt>VAT jurisdictions: UK, NL, PL</dt><dd>3</dd></div>
+    <div><dt>currencies, GBP and EUR</dt><dd>2</dd></div>
+    <div><dt>across banking, healthcare and publishing finance</dt><dd>10 yrs</dd></div>
+  </dl>
+</header>
+
+<main>
+  <section class="warm" id="about">
+    <div class="wrap split">
+      <h2>About me</h2>
+      <div class="text">
+        <p>I started my career in Colombo, valuing institutional funds for HSBC’s Edinburgh-based clients. I then worked in healthcare finance for US clients, where I was promoted twice in just over two years.</p>
+        <p>In 2022 I moved to Scotland for an MSc in Accounting &amp; Finance at the University of Dundee. Today I am the in-house finance function for an international chess-publishing group. I started as bookkeeper for one company and took on all three as the group grew through acquisition.</p>
+        <p>I am CIMA part-qualified and working towards CGMA. I am also a member of the GLG expert network.</p>
+        <p>My current interests are investment banking, company valuation and cross-border finance.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="what-i-do">
+    <div class="wrap split">
       <h2>What I do</h2>
-      <ul>
+      <ul class="work text">
         <li>Full accounting cycle for several companies, including month-end close, intercompany and group reporting</li>
         <li>UK, Dutch and Polish VAT, and review of external accountants’ work before filing</li>
         <li>Payables, receivables, payroll, royalties and logistics</li>
-        <li>Xero administration, with experience in SAP, Workday, Exact Online, QuickBooks and Excel</li>
+        <li>Xero administration</li>
       </ul>
-    </section>
+    </div>
+  </section>
 
-    <section>
+  <section class="warm" id="skills">
+    <div class="wrap split">
+      <h2>My skills</h2>
+      <ul class="skills">
+        <li>Xero</li>
+        <li>SAP</li>
+        <li>Workday</li>
+        <li>Exact Online</li>
+        <li>QuickBooks</li>
+        <li>Excel · Macros · Pivots</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap split">
       <h2>Experience and education</h2>
-      <ul class="jobs">
-        <li><span class="year">Today</span><span>Quality Chess and New in Chess <span class="what">Group Finance &amp; Operations Manager</span></span></li>
-        <li><span class="year">2023</span><span>University of Dundee <span class="what">MSc Accounting &amp; Finance, Merit</span></span></li>
-        <li><span class="year">2020</span><span>HealthRecon Connect <span class="what">US healthcare finance</span></span></li>
-        <li><span class="year">2019</span><span>Acuity Stockbrokers <span class="what">Client accounting in investment trading</span></span></li>
-        <li><span class="year">2015</span><span>HSBC <span class="what">Daily net asset values for institutional funds</span></span></li>
+      <ul class="jobs text">
+        <li><span class="year">Today</span><span><strong>Quality Chess and New in Chess</strong>Group Finance &amp; Operations Manager</span></li>
+        <li><span class="year">2023</span><span><strong>University of Dundee</strong>MSc Accounting &amp; Finance, Merit</span></li>
+        <li><span class="year">2020</span><span><strong>HealthRecon Connect</strong>US healthcare finance</span></li>
+        <li><span class="year">2019</span><span><strong>Acuity Stockbrokers</strong>Client accounting in investment trading</span></li>
+        <li><span class="year">2015</span><span><strong>HSBC</strong>Daily net asset values for institutional funds</span></li>
       </ul>
-    </section>
+    </div>
+  </section>
 
-    <section>
-      <h2>Research</h2>
-      <ul>
-        <li><a href="https://www.researchgate.net/search?q=Impact%20of%20Corporate%20Social%20Responsibility%20Financial%20Performance%20UK%20Listed%20Companies%20De%20Silva">The impact of corporate social responsibility on the financial performance of UK listed companies</a> <span class="detail">2023</span></li>
-        <li><a href="https://www.researchgate.net/search?q=Financial%20Behaviour%20of%20Millennials%20University%20Undergraduates%20Sri%20Lanka">Financial behaviour of millennials: a study on university undergraduates in Sri Lanka</a> <span class="detail">2020, with A. Adhikari</span></li>
-      </ul>
-    </section>
+  <section class="warm" id="ideas">
+    <div class="wrap">
+      <h2>Ideas &amp; research</h2>
+      <div class="tiles">
+        <!-- NEW TILE: copy this block, paste it below this comment and fill it in.
+        <a class="tile" href="https://LINK">
+          <span class="type">Project, 2027</span>
+          <h3>Title</h3>
+          <p>One or two sentences about it.</p>
+        </a>
+        -->
+        <a class="tile" href="https://www.researchgate.net/search?q=Impact%20of%20Corporate%20Social%20Responsibility%20Financial%20Performance%20UK%20Listed%20Companies%20De%20Silva">
+          <span class="type">Research, 2023</span>
+          <h3>The impact of corporate social responsibility on the financial performance of UK listed companies</h3>
+        </a>
+        <a class="tile" href="https://www.researchgate.net/search?q=Financial%20Behaviour%20of%20Millennials%20University%20Undergraduates%20Sri%20Lanka">
+          <span class="type">Research, 2020</span>
+          <h3>Financial behaviour of millennials: a study on university undergraduates in Sri Lanka</h3>
+          <p>Co-authored</p>
+        </a>
+      </div>
+    </div>
+  </section>
 
-    <section>
-      <h2>Work with me</h2>
-      <p>I am open to conversations about finance and operations roles, finance support for small and growing businesses, and talks or research. <a href="mailto:desilvabimalka@yahoo.com">Send me an email</a>.</p>
-    </section>
-  </main>
+  <section id="contact">
+    <div class="wrap split">
+      <h2>Contact me</h2>
+      <div class="text">
+        <p>I am open to new opportunities, in the UK and abroad.</p>
+        <div class="buttons">
+          <a class="btn main" href="mailto:desilvabimalka@yahoo.com">desilvabimalka@yahoo.com</a>
+          <a class="btn" href="https://www.linkedin.com/in/bimalkadesilva">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
 
-  <footer>© 2026 Bimalka de Silva</footer>
-</div>
+<footer><div class="wrap">© 2026 Bimalka de Silva</div></footer>
 </body>
 </html>
